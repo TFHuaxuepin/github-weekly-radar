@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>GitHub 周榜 · 第 52 周</title>
+<title>GitHub 周榜 · 第 53 周</title>
 <style>
   :root {
     --ink:#1a1a1a; --sub:#6b7280; --line:#e8e8ea; --bg:#f7f7f8;
@@ -89,23 +89,23 @@
 </head>
 <body>
 <header><div class="wrap">
-  <h1>GitHub 周榜 · 第 52 周</h1>
-  <div class="date">2026年12月21日　A 办公效率 · B 生活娱乐</div>
+  <h1>GitHub 周榜 · 第 53 周</h1>
+  <div class="date">2026年12月28日　A 办公效率 · B 生活娱乐</div>
 </div></header>
 
 <div class="wrap">
   <div class="summary">
     <div class="label">本周摘要</div>
-    <p>共筛出 <span class="kv">20</span> 个值得看的项目：
-       办公效率 <span class="kv">11</span> 个，
+    <p>共筛出 <span class="kv">19</span> 个值得看的项目：
+       办公效率 <span class="kv">10</span> 个，
        生活娱乐 <span class="kv">9</span> 个。</p>
-    <p>办公方向集中在：文档解析OCR 3 个、多受众汇报生成 2 个、本地语义检索 2 个、Agent工作流编排 2 个。</p>
-    <p>生活娱乐方向：纯娱乐休闲 6、生活实用工具 3。</p>
+    <p>办公方向集中在：本地语义检索 2 个、Agent工作流编排 2 个、文档解析OCR 2 个、钉钉生态自动化 1 个。</p>
+    <p>生活娱乐方向：纯娱乐休闲 5、生活实用工具 4。</p>
     <p style="color:#6b7280;font-size:13px;">
        筛选方式：按你的工作画像用 AI 逐条判定「能用在哪个具体场景」，相关度低于 65% 不进榜。</p>
   </div>
 
-  <section><h2>A1 · 新星榜<span class="sub">近 30 天新建，可提前上手｜本周新品达标仅 4 个，稀缺</span></h2>
+  <section><h2>A1 · 新星榜<span class="sub">近 30 天新建，可提前上手｜本周新品达标仅 3 个，稀缺</span></h2>
     <a class="card" href="https://github.com/corpdock-ai/corpdock" target="_blank" rel="noopener">
       <div class="card-top">
         <span class="idx">1</span>
@@ -113,163 +113,148 @@
         
         <span class="tag">钉钉生态自动化</span>
       </div>
-      <div class="row what"><b>是什么</b>自托管企业级AI Agent工作台，飞书/钉钉/企微三端融合，带HITL人工审批与可插拔接口</div><div class="row how"><b>怎么用</b>一台2C4G单机Docker部署，浏览器管理后台，可接Ollama或多模型API</div><div class="row use"><b>你的用法</b>把16个部门绩效责任书的催办问答和审批节点放进钉钉侧，人工审批兜底不用自己盯回执；复杂判断和取数仍要写适配接口</div>
-      <div class="row risk"><b>注意</b>需自建服务器，钉钉侧深度适配需自己配，社区较新</div>
+      <div class="row what"><b>是什么</b>面向中小企业的自托管 AI Agent 工作台，主打 IM 机器人侧：飞书/钉钉/企微三端接入、多模型、带人工介入审批</div><div class="row how"><b>怎么用</b>单机 Docker Compose 起服务即可，内接钉钉/飞书/企微，可挂 Ollama 或外部模型，含审批节点</div><div class="row use"><b>你的用法</b>把 16 个部门绩效责任书的催办消息、重点任务滞后预警、基本功课题汇总直接挂到钉钉机器人上自动发出并等人工确认，不用人一个个翻表发消息</div>
+      <div class="row risk"><b>注意</b>需自建 Docker 服务，钉钉侧权限与审批节点配置要自己调，社区较新验证有限</div>
       <div class="meta">
-        <span class="star">★ 355</span>
-        <span class="est">估 +106 / 周</span>
-        <span class="score">71.9</span>
+        <span class="star">★ 815</span>
+        <span class="est">估 +244 / 周</span>
+        <span class="score">82.6</span>
       </div>
     </a>
-    <a class="card" href="https://github.com/123zhaozheng/SlideForge" target="_blank" rel="noopener">
+    <a class="card" href="https://github.com/Isabellaalekseev/reworkd" target="_blank" rel="noopener">
       <div class="card-top">
         <span class="idx">2</span>
-        <span class="name">123zhaozheng/SlideForge</span>
-        
-        <span class="tag">多受众汇报生成</span>
+        <span class="name">Isabellaalekseev/reworkd</span>
+        <span class="badge new">新上榜</span>
+        <span class="tag">数据采集监控</span>
       </div>
-      <div class="row what"><b>是什么</b>把文档、要点或多批 AI 幻灯片重组为原生可编辑 PPTX 的生成管线。</div><div class="row how"><b>怎么用</b>作为 Agent Skill 运行，输出 OOXML 分层文件，需要大模型调用。</div><div class="row use"><b>你的用法</b>月度运营报告和经营计划汇报，让 PPT 大纲自动成稿，但多受众版本仍要人切口径。</div>
-      <div class="row risk"><b>注意</b>依赖 AI 批量生成，产出需人工校版面与数据。</div>
+      <div class="row what"><b>是什么</b>AI 驱动的网页结构化抓取平台，自动生成 schema 并批量爬取成结构化数据。</div><div class="row how"><b>怎么用</b>需要起服务并配 LLM API，配置抓取规则后批量跑。</div><div class="row use"><b>你的用法</b>能用它把化纤行情（短纤/PTA/乙二醇/PX/原油）和公众号资讯定时成结构化数据，不用再手工抄行情台账；但入库后的比对与简报生成还得自己接。</div>
+      <div class="row risk"><b>注意</b>需自建服务与 API 费用，目标站点反爬要另处理</div>
       <div class="meta">
-        <span class="star">★ 100</span>
-        <span class="est">估 +29 / 周</span>
-        <span class="score">66.8</span>
+        <span class="star">★ 437</span>
+        <span class="est">估 +131 / 周</span>
+        <span class="score">64.8</span>
       </div>
     </a>
-    <a class="card" href="https://github.com/StanislavV01/pdfctx" target="_blank" rel="noopener">
+    <a class="card" href="https://github.com/DeployNet552/privategpt" target="_blank" rel="noopener">
       <div class="card-top">
         <span class="idx">3</span>
-        <span class="name">StanislavV01/pdfctx</span>
-        
-        <span class="tag">文档解析OCR</span>
-      </div>
-      <div class="row what"><b>是什么</b>面向 AI Agent 的文档检索服务，支持 PDF、Word、PowerPoint、HTML，索引阶段不用 LLM，本地 MCP 服务约 50ms 检索。</div><div class="row how"><b>怎么用</b>本地起 Python FastAPI/MCP 服务，文档建索引后供检索，不依赖云 API。</div><div class="row use"><b>你的用法</b>把研报和历史材料建成本地索引后，找「恒逸自产比例」这类数不用再翻目录，且能返回原文出处，缓解痛点 5；但索引质量取决于文本解析，扫描件仍需先 OCR。</div>
-      <div class="row risk"><b>注意</b>以英文财务榜单验证为主，中文扫描件与表格版式解析需另行验证。</div>
-      <div class="meta">
-        <span class="star">★ 982</span>
-        <span class="est">估 +294 / 周</span>
-        <span class="score">65.8</span>
-      </div>
-    </a>
-    <a class="card" href="https://github.com/JunyangLian/SourceLoom" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">4</span>
-        <span class="name">JunyangLian/SourceLoom</span>
-        
+        <span class="name">DeployNet552/privategpt</span>
+        <span class="badge new">新上榜</span>
         <span class="tag">本地语义检索</span>
       </div>
-      <div class="row what"><b>是什么</b>本地优先的个人知识工作台，偏文档解析与可回溯原文的检索问答，带全文搜索。</div><div class="row how"><b>怎么用</b>Windows 桌面应用，FastAPI 本地服务，文档解析入库后全文检索，中文优先。</div><div class="row use"><b>你的用法</b>缓解「资料在库里用不起来」：把 D:\工作 的研报和经营计划解析入库，问『恒逸自产比例』能带原文出处答，不用翻目录再读一遍。</div>
-      <div class="row risk"><b>注意</b>新项目 star 少，增量索引与上万文件的性能未验证。</div>
+      <div class="row what"><b>是什么</b>本地优先的文档问答工具，把本地文档嵌入向量做检索问答，资料不出本机。</div><div class="row how"><b>怎么用</b>pip 安装后本地跑，需要本地 embedding/LLM 模型或本地 API，浏览器或命令行提问。</div><div class="row use"><b>你的用法</b>用它以后查「恒逸自产比例」这类换说法的问题不用再逐个翻 D:\工作 的目录，直接带引用回答；但万文件增量索引还要自己维护。</div>
+      <div class="row risk"><b>注意</b>中文检索效果依赖模型选型，初始索引耗时长</div>
       <div class="meta">
-        <span class="star">★ 122</span>
-        <span class="est">估 +30 / 周</span>
-        <span class="score">64.6</span>
+        <span class="star">★ 438</span>
+        <span class="est">估 +131 / 周</span>
+        <span class="score">62.5</span>
       </div>
     </a></section>
   <section><h2>A2 · 常青榜<span class="sub">老牌但本周仍活跃，可立刻用</span></h2>
-    <a class="card" href="https://github.com/datalab-to/marker" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">1</span>
-        <span class="name">datalab-to/marker</span>
-        
-        <span class="tag">文档解析OCR</span>
-      </div>
-      <div class="row what"><b>是什么</b>把 PDF、Word、PPT 等转成 Markdown/JSON 的高精度文档解析工具，保留表格与版面结构。</div><div class="row how"><b>怎么用</b>pip 安装后在本地运行命令行或 Python 调用，可加模型提升准确率，无需上传云端。</div><div class="row use"><b>你的用法</b>外部研报、红头文件批量转结构化文本后进本地库，后续查「利润口径」数字时不用手工摘抄。</div>
-      <div class="row risk"><b>注意</b>复杂排版表格仍需抽检，OCR 部分依赖模型与算力。</div>
-      <div class="meta">
-        <span class="star">★ 4.1k</span>
-        <span class="est">估 +252 / 周</span>
-        <span class="score">85.7</span>
-      </div>
-    </a>
     <a class="card" href="https://github.com/netease-youdao/LobsterAI" target="_blank" rel="noopener">
       <div class="card-top">
-        <span class="idx">2</span>
+        <span class="idx">1</span>
         <span class="name">netease-youdao/LobsterAI</span>
         
         <span class="tag">Agent工作流编排</span>
       </div>
-      <div class="row what"><b>是什么</b>本地优先的桌面 AI Agent 客户端，带原生 Office 编辑、浏览器/电脑操作、MCP 插件与定时任务，可通过微信/企微下达指令</div><div class="row how"><b>怎么用</b>桌面端安装，接 DeepSeek 等模型 API，本地运行，可配置定时任务与 MCP 插件</div><div class="row use"><b>你的用法</b>用它以后，基本功课题评审等钉钉 AI 表格里的固定采集和整理可以设成定时任务交给它跑；但钉钉 AI 表格、审批流节点仍需自己写适配脚本，不能直接免手工</div>
-      <div class="row risk"><b>注意</b>企微/微信接入需配置证书与回调，Office 分步自动化稳定性未验证，定时任务出错排查仍靠人</div>
+      <div class="row what"><b>是什么</b>本地优先的桌面 AI 代理，带原生 Office 编辑、浏览器操作与 MCP 插件。</div><div class="row how"><b>怎么用</b>Windows、Mac 桌面安装，需配 DeepSeek 模型；支持定时任务和企微、微信接入。</div><div class="row use"><b>你的用法</b>可将 16 个部门绩效责任书回收、重点任务管理滞后检查用定时任务跑起来，并直接改 Word 或 Excel，减少手动盯表和逐条发通知。</div>
+      <div class="row risk"><b>注意</b>依赖外部大模型 API；企微或微信接入可能需要自己配置，属于新项目，稳定性尚未验证</div>
       <div class="meta">
-        <span class="star">★ 6804</span>
-        <span class="est">估 +153 / 周</span>
-        <span class="score">84.4</span>
+        <span class="star">★ 7027</span>
+        <span class="est">估 +154 / 周</span>
+        <span class="score">87.0</span>
       </div>
     </a>
-    <a class="card" href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">
+    <a class="card" href="https://github.com/icip-cas/PPTAgent" target="_blank" rel="noopener">
       <div class="card-top">
-        <span class="idx">3</span>
-        <span class="name">n8n-io/n8n</span>
-        
-        <span class="tag">Agent工作流编排</span>
-      </div>
-      <div class="row what"><b>是什么</b>开源节点式工作流自动化平台，偏系统间取数搬运，内置 400+ 集成与原生 AI 节点，可自托管。</div><div class="row how"><b>怎么用</b>Docker 或 npm 自建服务，浏览器里拖节点编排；需配数据库，第三方节点常要 API Key。</div><div class="row use"><b>你的用法</b>用它以后 16 个部门绩效责任书回收可配成表单触发加审批节点，失败重试和执行历史、人工审批兜底不用自己写；但钉钉 AI 表格没有官方节点、复杂判断仍需写代码。</div>
-      <div class="row risk"><b>注意</b>钉钉节点要自己适配，重型部署，脚本迁移成本高。</div>
-      <div class="meta">
-        <span class="star">★ 21.5k</span>
-        <span class="est">估 +549 / 周</span>
-        <span class="score">83.8</span>
-      </div>
-    </a>
-    <a class="card" href="https://github.com/presenton/presenton" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">4</span>
-        <span class="name">presenton/presenton</span>
+        <span class="idx">2</span>
+        <span class="name">icip-cas/PPTAgent</span>
         
         <span class="tag">多受众汇报生成</span>
       </div>
-      <div class="row what"><b>是什么</b>开源 AI 演示文稿生成器，带 API，可从文本/大纲直接出 PPT 模板化页面</div><div class="row how"><b>怎么用</b>Docker 自建或走 API，需接 LLM，浏览器/接口调用</div><div class="row use"><b>你的用法</b>同一套经营数据出集团版、事业部版、董事会版三份汇报 PPT 大纲和页面，省掉每版重排一遍版式；但取数和口径沿革核对还得自己先做好</div>
-      <div class="row risk"><b>注意</b>自建需模型 API 与算力，生成版式的中文排版和风格需适配，不能替代人工定稿</div>
+      <div class="row what"><b>是什么</b>反思式 PPT 自动生成 agent 框架，从资料生成幻灯片。</div><div class="row how"><b>怎么用</b>Python 环境本地运行，接入大模型 API，通过 MCP 取文件。</div><div class="row use"><b>你的用法</b>把经营计划、月度运营报告的结论与依据自动整理成对外汇报的 PPT 大纲和初稿，少一版一版手工调整版式；口径出处仍需自己喂给它。</div>
+      <div class="row risk"><b>注意</b>需要配置大模型，生成质量依赖源数据质量</div>
       <div class="meta">
-        <span class="star">★ 1.2k</span>
-        <span class="est">估 +147 / 周</span>
-        <span class="score">83.5</span>
-      </div>
-    </a>
-    <a class="card" href="https://github.com/Marker-Inc-Korea/AutoRAG" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">5</span>
-        <span class="name">Marker-Inc-Korea/AutoRAG</span>
-        
-        <span class="tag">本地语义检索</span>
-      </div>
-      <div class="row what"><b>是什么</b>面向 Agent 的本地文档 RAG 方案，能直接检索 PDF、PPT、Word、邮件和聊天记录，无需 Docker</div><div class="row how"><b>怎么用</b>本地安装运行，构建嵌入索引后可检索；数据不出本地</div><div class="row use"><b>你的用法</b>用它以后，问「恒逸自产比例」就不用在 D:\工作 里翻目录了，经营材料、月度运营报告和历史口径文件能直接被带引用地检索出来，研报和在线文档入库后也能问答</div>
-      <div class="row risk"><b>注意</b>首次索引上万个文件耗时较长，中文检索效果需实测，大文件库的增量更新要调</div>
-      <div class="meta">
-        <span class="star">★ 6415</span>
-        <span class="est">估 +41 / 周</span>
-        <span class="score">83.5</span>
-      </div>
-    </a>
-    <a class="card" href="https://github.com/iOfficeAI/OfficeCLI" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">6</span>
-        <span class="name">iOfficeAI/OfficeCLI</span>
-        
-        <span class="tag">Office文档生成管线</span>
-      </div>
-      <div class="row what"><b>是什么</b>面向 AI 代理的单文件 Office 工具集：命令行读写与自动化 Word/Excel/PPT，不依赖安装 Office。</div><div class="row how"><b>怎么用</b>下载单个二进制后命令行调用，或作为代理工具被脚本调用，纯本地运行。</div><div class="row use"><b>你的用法</b>月度运营报告、部门绩效目标责任书批量套模板时，不用手工点开 Office 一份份改，脚本可直接按内容生成 PPT/Word/Excel。</div>
-      <div class="row risk"><b>注意</b>命令行为主，格式复杂排版仍需模板设计</div>
-      <div class="meta">
-        <span class="star">★ 3.4k</span>
-        <span class="est">估 +854 / 周</span>
-        <span class="score">82.8</span>
+        <span class="star">★ 5348</span>
+        <span class="est">估 +51 / 周</span>
+        <span class="score">85.8</span>
       </div>
     </a>
     <a class="card" href="https://github.com/opendatalab/MinerU" target="_blank" rel="noopener">
       <div class="card-top">
-        <span class="idx">7</span>
+        <span class="idx">3</span>
         <span class="name">opendatalab/MinerU</span>
         
         <span class="tag">文档解析OCR</span>
       </div>
-      <div class="row what"><b>是什么</b>把 PDF、Office 等复杂文档还原成结构化 Markdown/JSON 的文档解析工具</div><div class="row how"><b>怎么用</b>本地部署或命令行运行，带版面分析与表格识别，可配 GPU 提速</div><div class="row use"><b>你的用法</b>外部研报和历史经营计划入库前，把版面和表格提取成文本和结构化数据，不再手工复制粘贴；口径抽取的原料质量更稳</div>
-      <div class="row risk"><b>注意</b>需 Python 环境与较多内存，扫描件要另配 OCR</div>
+      <div class="row what"><b>是什么</b>一个 PDF/Office 文档到 Markdown/JSON 的深度解析工具，带版面分析与表格还原。</div><div class="row how"><b>怎么用</b>pip 或 Docker 本地运行，可选装模型，无网络依赖；命令行批量处理目录。</div><div class="row use"><b>你的用法</b>把 D:\工作 里的经营计划、研报、红头文件批量转成结构化文本再入本地检索，「找得到」这步不用再手翻</div>
+      <div class="row risk"><b>注意</b>模型下载体积大，扫描件质量差时表格还原仍需人工复核</div>
       <div class="meta">
-        <span class="star">★ 8.5k</span>
-        <span class="est">估 +583 / 周</span>
-        <span class="score">82.6</span>
+        <span class="star">★ 8.7k</span>
+        <span class="est">估 +591 / 周</span>
+        <span class="score">85.7</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/datalab-to/marker" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="idx">4</span>
+        <span class="name">datalab-to/marker</span>
+        
+        <span class="tag">文档解析OCR</span>
+      </div>
+      <div class="row what"><b>是什么</b>高精度 PDF 转 Markdown/JSON 的解析器，保留版面与表格结构，偏文档解析侧</div><div class="row how"><b>怎么用</b>本地 Python 安装运行，模型权重可下载，无需联网服务</div><div class="row use"><b>你的用法</b>把外部研报和扫描件批量转成可检索的表格文本入库，月度运营报告引用的外部数据不用手工摘录到 xlsx</div>
+      <div class="row risk"><b>注意</b>首次需下载模型权重，大文件耗时较长</div>
+      <div class="meta">
+        <span class="star">★ 4.1k</span>
+        <span class="est">估 +250 / 周</span>
+        <span class="score">85.7</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/iOfficeAI/OfficeCLI" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="idx">5</span>
+        <span class="name">iOfficeAI/OfficeCLI</span>
+        
+        <span class="tag">Office文档生成管线</span>
+      </div>
+      <div class="row what"><b>是什么</b>面向 AI agent 的 Office 命令行套件，读取/编辑/批量自动化 Word、Excel、PPT，偏文档生成管线侧</div><div class="row how"><b>怎么用</b>单二进制文件本地安装，命令行调用，无需装 Office</div><div class="row use"><b>你的用法</b>把 16 个部门绩效责任书和月度运营报告改成模板套数据批量出稿，内容改在数据层、版式由模板管，不用一版版手工改字号行距</div>
+      <div class="row risk"><b>注意</b>命令行操作，复杂版式仍需自行封装模板逻辑</div>
+      <div class="meta">
+        <span class="star">★ 3.4k</span>
+        <span class="est">估 +838 / 周</span>
+        <span class="score">85.2</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/infiniflow/ragflow" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="idx">6</span>
+        <span class="name">infiniflow/ragflow</span>
+        
+        <span class="tag">本地语义检索</span>
+      </div>
+      <div class="row what"><b>是什么</b>一个面向 Agent 的 RAG 引擎，把本地文档切块建索引后做检索与带引用的问答。</div><div class="row how"><b>怎么用</b>Docker Compose 起服务，配向量库（Elasticsearch/Infinity）和 LLM API，浏览器上传与管理知识库。</div><div class="row use"><b>你的用法</b>把 D:\工作 的目录与卡片层接进来后，「恒逸自产比例」这类换说法也能直接问出带出处的数，不用翻目录</div>
+      <div class="row risk"><b>注意</b>部署组件重，默认要起数据库与 LLM 服务，数据虽本地但需自己保证不外传</div>
+      <div class="meta">
+        <span class="star">★ 9.6k</span>
+        <span class="est">估 +604 / 周</span>
+        <span class="score">84.9</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/windmill-labs/windmill" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="idx">7</span>
+        <span class="name">windmill-labs/windmill</span>
+        
+        <span class="tag">Agent工作流编排</span>
+      </div>
+      <div class="row what"><b>是什么</b>代码优先的工作流与内部应用平台，自带可靠的编排执行、失败重试和执行历史</div><div class="row how"><b>怎么用</b>Docker 自托管 + 数据库，SSH 或 Git 同步写脚本，网页端查看运行状态</div><div class="row use"><b>你的用法</b>重点任务滞后预警、绩效责任书自动催办可以变成带执行历史和失败重试的可视化任务，非技术同事也能在页面看谁卡住；但钉钉节点要以 HTTP 或脚本方式自己封，复杂判断仍得写代码</div>
+      <div class="row risk"><b>注意</b>自托管运维成本，钉钉连接器非官方需自行适配</div>
+      <div class="meta">
+        <span class="star">★ 1.9k</span>
+        <span class="est">估 +79 / 周</span>
+        <span class="score">83.8</span>
       </div>
     </a></section>
   <section><h2>B · 生活娱乐<span class="sub">工作之外，但真的会用</span></h2>
@@ -280,132 +265,132 @@
         
         <span class="tag">生活实用工具</span>
       </div>
-      <div class="row what"><b>是什么</b>一本程序员写的家常菜谱，含大量中式菜品的食材和分步做法。</div><div class="row how"><b>怎么用</b>网页或 Markdown 直接阅读，纯静态文档，无需安装任何东西。</div><div class="row use"><b>生活场景</b>周末照着做家常菜，按步骤图备料下锅，连厨房新手也能跟。</div>
+      <div class="row what"><b>是什么</b>一份中文家常菜谱合集，按菜分步骤写清用料和做法，带图文。</div><div class="row how"><b>怎么用</b>GitHub 上直接网页看，或下载 Markdown 本地存着，不用装任何东西。</div><div class="row use"><b>生活场景</b>周末照着做红烧肉、可乐鸡翅，先看用料表和分步步骤，照着做不容易失手。</div>
       
       <div class="meta">
         <span class="star">★ 10.5k</span>
         <span class="est">估 +295 / 周</span>
+        <span class="score">87.0</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/hendricius/the-bread-code" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="idx">2</span>
+        <span class="name">hendricius/the-bread-code</span>
+        
+        <span class="tag">生活实用工具</span>
+      </div>
+      <div class="row what"><b>是什么</b>程序员式的面包烘焙教程，含面团原理、步骤图和配方仓库</div><div class="row how"><b>怎么用</b>直接阅读仓库里的教程和配方，按步骤在家用烤箱操作</div><div class="row use"><b>生活场景</b>周末照着配方做吐司和欧包，从揉面发酵看到烤出成品</div>
+      <div class="row risk"><b>注意</b>只有英文文本，需要自己看懂配方比例</div>
+      <div class="meta">
+        <span class="star">★ 4150</span>
+        <span class="est">估 +9 / 周</span>
+        <span class="score">84.2</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/photoprism/photoprism" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="idx">3</span>
+        <span class="name">photoprism/photoprism</span>
+        
+        <span class="tag">生活实用工具</span>
+      </div>
+      <div class="row what"><b>是什么</b>自建的 AI 照片管理应用，能自动按人脸、地点、内容给照片分类并搜索。</div><div class="row how"><b>怎么用</b>需要 Docker 起服务，装在自己的电脑或 NAS 上，浏览器访问。</div><div class="row use"><b>生活场景</b>把家里十几年的旧照片导进硬盘，按人脸认出谁是谁，按地点翻出旅游照片。</div>
+      <div class="row risk"><b>注意</b>要自己搭 Docker 服务，首次建索引比较久。</div>
+      <div class="meta">
+        <span class="star">★ 4.1k</span>
+        <span class="est">估 +87 / 周</span>
         <span class="score">83.9</span>
       </div>
     </a>
-    <a class="card" href="https://github.com/ppy/osu" target="_blank" rel="noopener">
+    <a class="card" href="https://github.com/ayangweb/BongoCat" target="_blank" rel="noopener">
       <div class="card-top">
-        <span class="idx">2</span>
-        <span class="name">ppy/osu</span>
+        <span class="idx">4</span>
+        <span class="name">ayangweb/BongoCat</span>
         
         <span class="tag">纯娱乐休闲</span>
       </div>
-      <div class="row what"><b>是什么</b>免费开源的音乐节奏游戏，按节拍点击或拖动手点。</div><div class="row how"><b>怎么用</b>桌面或手机端安装即玩，可导入谱面，单机离线。</div><div class="row use"><b>生活场景</b>通勤或睡前打两首喜欢的歌，练手速顺便听歌。</div>
+      <div class="row what"><b>是什么</b>一个跨平台桌面宠物，一只会跟着鼠标和键盘敲鼓的猫。</div><div class="row how"><b>怎么用</b>下载安装包运行，纯本地，不联网不占资源。</div><div class="row use"><b>生活场景</b>工作或看剧时桌面角落放只 BongoCat，敲键盘它跟着拍，无聊时看它卖萌。</div>
       
       <div class="meta">
-        <span class="star">★ 2.0k</span>
-        <span class="est">估 +30 / 周</span>
+        <span class="star">★ 2.5k</span>
+        <span class="est">估 +278 / 周</span>
+        <span class="score">83.9</span>
+      </div>
+    </a>
+    <a class="card" href="https://github.com/open-ani/animeko" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="idx">5</span>
+        <span class="name">open-ani/animeko</span>
+        
+        <span class="tag">纯娱乐休闲</span>
+      </div>
+      <div class="row what"><b>是什么</b>一站式追番平台，能找到番、追番、带弹幕在线看，还支持离线缓存。</div><div class="row how"><b>怎么用</b>安装安卓或桌面客户端，能接 Bangumi 同步收藏，不用自己搭服务器。</div><div class="row use"><b>生活场景</b>晚上追当季新番，弹幕开着看，出门前把没看完的集数缓存到手机。</div>
+      <div class="row risk"><b>注意</b>部分资源依赖 BitTorrent，需要网络畅通。</div>
+      <div class="meta">
+        <span class="star">★ 2.3k</span>
+        <span class="est">估 +99 / 周</span>
         <span class="score">83.9</span>
       </div>
     </a>
     <a class="card" href="https://github.com/yairm210/Unciv" target="_blank" rel="noopener">
       <div class="card-top">
-        <span class="idx">3</span>
+        <span class="idx">6</span>
         <span class="name">yairm210/Unciv</span>
         
         <span class="tag">纯娱乐休闲</span>
       </div>
-      <div class="row what"><b>是什么</b>开源版《文明5》重制，回合制4X策略游戏</div><div class="row how"><b>怎么用</b>手机装 apk 或电脑装客户端，纯单机不联网，有中文</div><div class="row use"><b>生活场景</b>下班在地铁上或睡前开一局，造城打仗玩到深夜</div>
-      
+      <div class="row what"><b>是什么</b>开源重制的《文明 V》策略游戏，能在安卓和桌面运行。</div><div class="row how"><b>怎么用</b>Android 从应用商店或 APK 安装，桌面下载对应包，纯本地离线玩。</div><div class="row use"><b>生活场景</b>通勤路上或周末开一局，体验建城扩张的 4X 策略游戏。</div>
+      <div class="row risk"><b>注意</b>免费版相比原作有精简，适合喜欢慢节奏回合制的人。</div>
       <div class="meta">
         <span class="star">★ 1.2k</span>
         <span class="est">估 +24 / 周</span>
         <span class="score">83.9</span>
       </div>
     </a>
-    <a class="card" href="https://github.com/rwv/chinese-dos-games" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">4</span>
-        <span class="name">rwv/chinese-dos-games</span>
-        
-        <span class="tag">纯娱乐休闲</span>
-      </div>
-      <div class="row what"><b>是什么</b>中文 DOS 经典游戏合集，几百个老游戏可下载</div><div class="row how"><b>怎么用</b>网页直接下载，多数在浏览器或用 DOSBox 跑</div><div class="row use"><b>生活场景</b>周末重温《仙剑》《大富翁》这些童年游戏，怀旧一把</div>
-      <div class="row risk"><b>注意</b>部分文件年代久，需配 DOS 模拟器</div>
-      <div class="meta">
-        <span class="star">★ 1.0k</span>
-        <span class="est">估 +23 / 周</span>
-        <span class="score">83.9</span>
-      </div>
-    </a>
     <a class="card" href="https://github.com/grocy/grocy" target="_blank" rel="noopener">
       <div class="card-top">
-        <span class="idx">5</span>
+        <span class="idx">7</span>
         <span class="name">grocy/grocy</span>
         
         <span class="tag">生活实用工具</span>
       </div>
-      <div class="row what"><b>是什么</b>自建的家庭食品与日用品管理后台，管库存、保质期、购物单和家务</div><div class="row how"><b>怎么用</b>Docker 起服务加数据库，浏览器访问</div><div class="row use"><b>生活场景</b>记下冰箱里还有几天过期的牛奶，出门前把购物清单拉出来</div>
-      <div class="row risk"><b>注意</b>需自建，无播报推送，界面偏英文</div>
+      <div class="row what"><b>是什么</b>自建的家庭物资与管家系统，管理冰箱库存、采购清单和家务。</div><div class="row how"><b>怎么用</b>Docker 部署后浏览器访问，支持手机端，数据存在本地数据库。</div><div class="row use"><b>生活场景</b>记录冰箱里有什么菜、列购物清单和家务安排，周末照着清单采买。</div>
+      <div class="row risk"><b>注意</b>需要自己搭服务器，全英文界面无中文。</div>
       <div class="meta">
-        <span class="star">★ 9793</span>
+        <span class="star">★ 9815</span>
         <span class="est">估 +19 / 周</span>
         <span class="score">83.8</span>
       </div>
     </a>
-    <a class="card" href="https://github.com/YunYouJun/cook" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">6</span>
-        <span class="name">YunYouJun/cook</span>
-        
-        <span class="tag">生活实用工具</span>
-      </div>
-      <div class="row what"><b>是什么</b>一个中文做菜菜谱网站，按食材和菜名列出家常菜做法，带分步图</div><div class="row how"><b>怎么用</b>浏览器直接打开网站就能看，也可本地跑静态站点，不需要注册账号</div><div class="row use"><b>生活场景</b>周末照着做几道家常菜，通勤时提前想好晚饭做什么</div>
-      <div class="row risk"><b>注意</b>纯静态内容，无</div>
-      <div class="meta">
-        <span class="star">★ 6574</span>
-        <span class="est">估 +26 / 周</span>
-        <span class="score">82.6</span>
-      </div>
-    </a>
-    <a class="card" href="https://github.com/algerkong/AlgerMusicPlayer" target="_blank" rel="noopener">
-      <div class="card-top">
-        <span class="idx">7</span>
-        <span class="name">algerkong/AlgerMusicPlayer</span>
-        
-        <span class="tag">纯娱乐休闲</span>
-      </div>
-      <div class="row what"><b>是什么</b>第三方桌面音乐播放器，支持本地曲库、桌面歌词和远程控制。</div><div class="row how"><b>怎么用</b>下载安装后在电脑上播放本地歌曲，可选本地服务供手机遥控。</div><div class="row use"><b>生活场景</b>睡前在电脑上放本地歌单，屏保看滚动歌词。</div>
-      <div class="row risk"><b>注意</b>依赖特定平台安装包，功能以国内曲库适配为主</div>
-      <div class="meta">
-        <span class="star">★ 1.8k</span>
-        <span class="est">估 +112 / 周</span>
-        <span class="score">80.8</span>
-      </div>
-    </a>
-    <a class="card" href="https://github.com/OpenRCT2/OpenRCT2" target="_blank" rel="noopener">
+    <a class="card" href="https://github.com/OpenTTD/OpenTTD" target="_blank" rel="noopener">
       <div class="card-top">
         <span class="idx">8</span>
-        <span class="name">OpenRCT2/OpenRCT2</span>
+        <span class="name">OpenTTD/OpenTTD</span>
         
         <span class="tag">纯娱乐休闲</span>
       </div>
-      <div class="row what"><b>是什么</b>《过山车大亨 2》的开源重制版，可在现代系统上运行。</div><div class="row how"><b>怎么用</b>下载安装后导入原版游戏数据，用自带客户端直接游玩。</div><div class="row use"><b>生活场景</b>周末在电脑上重玩童年过山车乐园，建自己的游乐园。</div>
-      <div class="row risk"><b>注意</b>需要原版游戏文件，对配置有一定要求</div>
+      <div class="row what"><b>是什么</b>开源的《运输大亨》复刻游戏，经营铁路网和城市</div><div class="row how"><b>怎么用</b>下载安装后本地运行，桌面客户端，支持多人联机</div><div class="row use"><b>生活场景</b>周末躺在床上修铁路、运煤赚钱，一玩一晚上</div>
+      <div class="row risk"><b>注意</b>需自行下载图形资源包，老电脑也跑得动</div>
       <div class="meta">
-        <span class="star">★ 1.7k</span>
-        <span class="est">估 +25 / 周</span>
-        <span class="score">80.8</span>
+        <span class="star">★ 8637</span>
+        <span class="est">估 +18 / 周</span>
+        <span class="score">83.4</span>
       </div>
     </a>
-    <a class="card" href="https://github.com/chthollyphile/folia-major" target="_blank" rel="noopener">
+    <a class="card" href="https://github.com/EstrellaXD/Auto_Bangumi" target="_blank" rel="noopener">
       <div class="card-top">
         <span class="idx">9</span>
-        <span class="name">chthollyphile/folia-major</span>
+        <span class="name">EstrellaXD/Auto_Bangumi</span>
         
         <span class="tag">纯娱乐休闲</span>
       </div>
-      <div class="row what"><b>是什么</b>跨平台音乐播放器，支持本地文件和在线音源，歌词动画效果华丽。</div><div class="row how"><b>怎么用</b>下载安装后导入本地歌曲或登录歌单，桌面上直接播放。</div><div class="row use"><b>生活场景</b>晚上在家放歌，屏幕上看绚丽的歌词动画。</div>
-      <div class="row risk"><b>注意</b>部分在线音源需自行配置</div>
+      <div class="row what"><b>是什么</b>全自动追番工具，自动下载新番并整理</div><div class="row how"><b>怎么用</b>用 Docker 起服务，配合 qBittorrent 和 BT 站点订阅，浏览器管理</div><div class="row use"><b>生活场景</b>每季新番自动下到家里硬盘，下班打开就能看</div>
+      <div class="row risk"><b>注意</b>需自建 Docker 和下载器，需自备订阅源</div>
       <div class="meta">
-        <span class="star">★ 1.5k</span>
-        <span class="est">估 +267 / 周</span>
-        <span class="score">80.8</span>
+        <span class="star">★ 8369</span>
+        <span class="est">估 +34 / 周</span>
+        <span class="score">83.3</span>
       </div>
     </a></section>
 
@@ -413,14 +398,14 @@
     <div class="label" style="font-size:12px;color:#6b7280;letter-spacing:1px;margin-bottom:8px;">本周动手建议</div>
     <ol><li><b>[办公]</b>
         <a href="https://github.com/corpdock-ai/corpdock" target="_blank" rel="noopener">corpdock-ai/corpdock</a>
-        <span class="pk-what">自托管企业级AI Agent工作台，飞书/钉钉/企微三端融合，带HITL人工审批与可插拔接口</span>
-        <span class="pk-use">→ 把16个部门绩效责任书的催办问答和审批节点放进钉钉侧，人工审批兜底不用自己盯回执；复杂判断和取数仍要写适配接口</span></li><li><b>[办公]</b>
+        <span class="pk-what">面向中小企业的自托管 AI Agent 工作台，主打 IM 机器人侧：飞书/钉钉/企微三端接入、多模型、带人工介入审批</span>
+        <span class="pk-use">→ 把 16 个部门绩效责任书的催办消息、重点任务滞后预警、基本功课题汇总直接挂到钉钉机器人上自动发出并等人工确认，不用人一个个翻表发消息</span></li><li><b>[办公]</b>
         <a href="https://github.com/netease-youdao/LobsterAI" target="_blank" rel="noopener">netease-youdao/LobsterAI</a>
-        <span class="pk-what">本地优先的桌面 AI Agent 客户端，带原生 Office 编辑、浏览器/电脑操作、MCP 插件与定时任务，可通过微信/企微下达指令</span>
-        <span class="pk-use">→ 用它以后，基本功课题评审等钉钉 AI 表格里的固定采集和整理可以设成定时任务交给它跑；但钉钉 AI 表格、审批流节点仍需自己写适配脚本，不能直接免手工</span></li><li><b>[生活]</b>
+        <span class="pk-what">本地优先的桌面 AI 代理，带原生 Office 编辑、浏览器操作与 MCP 插件。</span>
+        <span class="pk-use">→ 可将 16 个部门绩效责任书回收、重点任务管理滞后检查用定时任务跑起来，并直接改 Word 或 Excel，减少手动盯表和逐条发通知。</span></li><li><b>[生活]</b>
         <a href="https://github.com/Anduin2017/HowToCook" target="_blank" rel="noopener">Anduin2017/HowToCook</a>
-        <span class="pk-what">一本程序员写的家常菜谱，含大量中式菜品的食材和分步做法。</span>
-        <span class="pk-use">→ 周末照着做家常菜，按步骤图备料下锅，连厨房新手也能跟。</span></li></ol>
+        <span class="pk-what">一份中文家常菜谱合集，按菜分步骤写清用料和做法，带图文。</span>
+        <span class="pk-use">→ 周末照着做红烧肉、可乐鸡翅，先看用料表和分步步骤，照着做不容易失手。</span></li></ol>
   </div>
 
   <footer>陈华鑫 · 自动周报｜数据源 GitHub Search API｜分类由 AI 完成后人工抽检</footer>
